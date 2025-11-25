@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import Lottie from "lottie-react";
-import welcomeAnimation from "../animations/welcome.json";
+import welcomeAnimation from "../animations/Welcome.json";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
