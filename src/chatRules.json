@@ -1,0 +1,18 @@
+[
+  {
+    "keywords": ["hello", "hi", "hey"],
+    "reply": "Hello! 👋 How can I help you today?"
+  },
+  {
+    "keywords": ["price", "cost"],
+    "reply": "Our prices start at just $10!"
+  },
+  {
+    "keywords": ["contact", "email", "support"],
+    "reply": "You can contact us at support@example.com 📧"
+  },
+  {
+    "keywords": ["bye", "goodbye"],
+    "reply": "Goodbye! Have a great day! 👋"
+  }
+]
