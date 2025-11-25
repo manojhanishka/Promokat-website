@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Lottie from "lottie-react";
-import BusinessTeamAnimation from "../animations/business-team.json";
+import BusinessTeamAnimation from "../animations/Business-team.json";
 
 const backgroundGradients = [
   "from-purple-600 via-pink-500 to-red-600",

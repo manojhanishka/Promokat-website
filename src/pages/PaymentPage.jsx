@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import axios from "axios";
 import Lottie from "lottie-react";
-import successAnimation from "../animations/success.json";
+import successAnimation from "../animations/Success.json";
 
 const PaymentPage = () => {
   const { state } = useLocation();
