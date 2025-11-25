@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import Lottie from "lottie-react";
-import deliveryAnimation from "../animations/delivery.json";
+import deliveryAnimation from "../animations/Delivery.json";
 
 const MyOrders = () => {
   const [orders, setOrders] = useState([]);
